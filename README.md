@@ -1,16 +1,58 @@
-## Hi there 👋
+#  Hi, I'm Sridevi Ravi
 
-<!--
-**SrideviRavi-dev/SrideviRavi-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Flutter Developer | Firebase | GetX
+ Open to Work | Fresher
+ India
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  About Me
+
+* 🎓 M.Sc Computer Science Graduate
+* 📱 Building mobile apps using Flutter
+* 🔥 Strong in Firebase (Auth, Firestore)
+* ⚡ Passionate about UI & Performance
+* 🌱 Currently improving my development skills
+
+---
+
+## 🛠️ Tech Stack
+
+* Languages: Dart, Python, C++
+* Mobile: Flutter
+* Backend: Firebase, Firestore
+* State Management: GetX
+* Tools: Git, GitHub
+
+---
+
+##  Projects
+
+###  Flutter E-commerce App
+
+* Full shopping app with cart & order system
+* Firebase backend integration
+* Clean UI with GetX
+
+🔗 Repo: https://github.com/SrideviRavi-dev/flutter-ecommerce-app
+
+---
+
+## 📊 GitHub Stats
+
+![Sridevi's GitHub stats](https://github-readme-stats.vercel.app/api?username=SrideviRavi-dev\&show_icons=true\&theme=tokyonight)
+
+---
+
+## 📫 Contact Me
+
+* 📧 Email:srideviravi2503@gmail.com
+* 💼 LinkedIn: 
+
+---
+
+## 🎯 Career Goal
+
+To start my career as a Flutter Developer and build scalable, real-world mobile applications.
+
+---
