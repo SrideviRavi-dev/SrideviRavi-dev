@@ -38,11 +38,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-![Sridevi's GitHub stats](https://github-readme-stats.vercel.app/api?username=SrideviRavi-dev\&show_icons=true\&theme=tokyonight)
-
----
 
 ## 📫 Contact Me
 
